@@ -8,7 +8,7 @@ I'm building toward a career in data analytics and AI engineering.
 - Following a 52-week roadmap: data analyst → AI engineer → AI consultant
 
 ## Background
-[One line about your experience]
+Veteran with experiance in Resource Management and Operations
 
 ## Projects
-Coming soon.
+Coming soon.git add
