@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Emmanuel Mokaya 👋
 
-<!--
-**3Mokaya/3Mokaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm building toward a career in data analytics and AI engineering.
 
-Here are some ideas to get you started:
+## Currently learning
+- Python, SQL, Git
+- Python basics (Module 1.2)
+- Following a 52-week roadmap: data analyst → AI engineer → AI consultant
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning Python basics (Module 1.2)
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Background
+[One line about your experience]
+
+## Projects
+Coming soon.
